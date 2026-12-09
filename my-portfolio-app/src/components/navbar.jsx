@@ -1,6 +1,5 @@
 
 import {
-    Code2,
     Moon,
     Sun,
     Menu,
@@ -9,7 +8,7 @@ import {
 
 import { useState } from "react";
 
-export default function Navbar({ darkMode, setDarkMode }) {
+export default function     ({ darkMode, setDarkMode }) {
 
     const [menuOpen, setMenuOpen] = useState(false);
 
