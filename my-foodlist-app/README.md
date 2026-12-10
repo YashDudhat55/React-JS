@@ -166,8 +166,8 @@ FoodieHub uses a warm food-inspired visual style:
 
 **Your Name**
 
--   GitHub: [@your-username](https://github.com/your-username)
--   Project: FoodieHub
+-   GitHub: [@Yash Dudhat](https://github.com/YashDudhat55/React-JS/tree/main/my-foodlist-app)
+-   Project: Foodlist
 
 > Replace the author name, GitHub username, and repository URL with your
 > own details.
@@ -176,8 +176,6 @@ FoodieHub uses a warm food-inspired visual style:
 
 ::: {align="center"}
 ### ⭐ If you like FoodieHub, give this project a star!
-
-`<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF7A45,100:E63946&height=110&section=footer" width="100%" />`{=html}
 
 **Made with ❤️ and a love for food.**
 :::
